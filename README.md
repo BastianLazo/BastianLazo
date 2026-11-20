@@ -1,11 +1,6 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="40px" />
   Bastián Lazo
 </h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2D9BF0&center=true&vCenter=true&width=435&lines=Computer+Engineering+Student;Data+Science+%26+ML+Enthusiast;From+Chile+%F0%9F%87%A8%F0%9F%87%B1;Building+%26+breaking+things" />
-</p>
 
 ---
 
