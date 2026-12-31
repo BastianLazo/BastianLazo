@@ -17,16 +17,17 @@
 
 I'm a **Computer Engineer** (Duoc UC, 2026) with a specialization in **Data Science**. I build web platforms, mobile apps and Machine Learning models, from design all the way to production.
 
-- 📱 Building a **cross-platform mobile app and web platform** for a real client (CODAR Reñaca).
-- 🧠 Trained and deployed **5 computer vision models** that run in production on Google Cloud Run.
-- 🥽 Developed interactive **virtual reality** experiences in Unity during my internship at Duoc UC's innovation center.
-- 🎯 I care about clean architecture, security, automated testing and products that people actually use.
+- Building a **cross-platform mobile app and web platform** for a real client (CODAR Reñaca).
+- Trained and deployed **5 computer vision models** that run in production on Google Cloud Run.
+- Developed interactive **virtual reality** experiences in Unity during my internship at Duoc UC's innovation center.
+
+I care about clean architecture, security, automated testing and building products that people actually use.
 
 ---
 
 ## Featured projects
 
-### 📱 CODAR Reñaca · Digital benefits card
+### CODAR Reñaca · Digital benefits card
 *Freelance Software Developer · 2026 – present*
 
 A benefits platform for the Corporación de Adelanto y Desarrollo de Reñaca. Members carry a **digital card with a QR code**, partner stores scan it to apply discounts, and administrators manage everything from a **web dashboard** with live statistics.
@@ -37,9 +38,16 @@ A benefits platform for the Corporación de Adelanto y Desarrollo de Reñaca. Me
 
 `React Native` `Expo` `JavaScript` `Firebase` `Cloud Functions` `Node.js` `Amazon SES` `GitHub Actions` `Jest`
 
+<p align="center">
+  <img src="https://bastianlazo.github.io/img/codar-tarjeta.webp" width="22%" alt="Digital card with QR code">&nbsp;
+  <img src="https://bastianlazo.github.io/img/codar-beneficios.webp" width="22%" alt="Benefits catalog">&nbsp;
+  <img src="https://bastianlazo.github.io/img/codar-detalle.webp" width="22%" alt="Benefit detail">&nbsp;
+  <img src="https://bastianlazo.github.io/img/codar-mapa.webp" width="22%" alt="Store map">
+</p>
+
 > Client project, so the source code is private. Screenshots are on my [portfolio](https://bastianlazo.github.io/#proyectos).
 
-### 🧠 Monsite · AI-powered hair diagnosis e-commerce
+### Monsite · AI-powered hair diagnosis e-commerce
 *AI Lead & Developer · Capstone project, Duoc UC · Aug – Nov 2026* · **[monsite.cl](https://monsite.cl)**
 
 An online store for hair-care products with a **"Diagnose your hair"** feature: the customer uploads two photos and the AI analyzes the hair and recommends products from the catalog.
@@ -52,7 +60,13 @@ An online store for hair-care products with a **"Diagnose your hair"** feature: 
 
 `Python` `TensorFlow` `Keras` `ResNet50` `Flask` `Docker` `Google Cloud Run` `Google Colab` `Firebase`
 
-### 🥽 EmotionLab VR · Duoc UC innovation center (CITT)
+<p align="center">
+  <img src="https://bastianlazo.github.io/img/monsite-resultado.webp" width="31%" alt="AI analysis result">&nbsp;
+  <img src="https://bastianlazo.github.io/img/monsite-caracteristicas.webp" width="31%" alt="Features detected by the AI">&nbsp;
+  <img src="https://bastianlazo.github.io/img/monsite-recomendaciones.webp" width="31%" alt="Recommended products">
+</p>
+
+### EmotionLab VR · Duoc UC innovation center (CITT)
 *Generalist Developer (Internship) · Sep – Nov 2025* · **[Read about it](https://www.duoc.cl/?noticia_post_type=emotionlab-la-plataforma-de-realidad-virtual-para-gestionar-las-emociones)**
 
 A virtual reality platform that helps students identify and manage their emotions while rehearsing oral presentations. It was recognized as **Innovative Project at Duoc UC's Demo Day 2024** and presented at **Congreso Futuro 2025**.
@@ -104,10 +118,10 @@ A virtual reality platform that helps students identify and manage their emotion
 
 ## Education & certifications
 
-- 🎓 **Computer Engineering**, Duoc UC, Viña del Mar campus (2023 – 2026, graduated). Includes the Computer Programming Analyst degree.
-- 📊 **Specialization in Data Science**, Duoc UC.
-- 📱 **Application Development** certification, Duoc UC (2024).
-- 🌐 **English: Upper-Intermediate (B2)**, Duoc UC International Certification. **Spanish:** native.
+- **Computer Engineering**, Duoc UC, Viña del Mar campus (2023 – 2026, graduated). Includes the Computer Programming Analyst degree.
+- **Specialization in Data Science**, Duoc UC.
+- **Application Development** certification, Duoc UC (2024).
+- **English: Upper-Intermediate (B2)**, Duoc UC International Certification. **Spanish:** native.
 
 ---
 
